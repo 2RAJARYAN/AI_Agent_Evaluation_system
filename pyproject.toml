@@ -1,0 +1,31 @@
+[project]
+name = "ai-agent-evaluation-system"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "2RAJARYAN", email = "rajabijit99+github@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "deepeval>=4.3.7",
+    "google-genai>=3.7.0",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.8.5",
+    "langchain-google-genai>=4.5.4",
+    "langchain-ollama>=1.2.0",
+    "numpy>=2.5.5",
+    "ollama>=0.6.4",
+    "pandas>=3.1.2",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "ragas>=0.4.4",
+]
+
+[project.scripts]
+ai-agent-evaluation-system = "ai_agent_evaluation_system:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
